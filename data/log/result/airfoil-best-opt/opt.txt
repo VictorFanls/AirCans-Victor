@@ -1,0 +1,51 @@
+----------------- Options ---------------
+arch: mconvnet
+batch_size: 16
+beta1: 0.9
+checkpoints_dir: ./checkpoints
+continue_train: False
+dataroot: datasets/airfoil
+dataset_mode: classification
+display_freq: 400
+epoch_count: 1
+export_folder: ./checkpoints\airfoil\export
+fc_n: 100
+flip_edges: 0.2
+gan_mode: vanilla
+gpu_ids: [0]
+init_gain: 0.02
+init_type: normal
+input_nc: 3
+isTrain: True
+load_size: 256
+lr: 0.0002
+lr_decay_iters: 50
+lr_policy: lambda
+max_dataset_size: inf
+name: airfoil
+ncf: [64, 128, 256, 256]
+ninput_edges: 3600
+niter: 100
+niter_decay: 100
+no_vis: False
+norm: group
+num_aug: 20
+num_groups: 1
+num_threads: 3
+output_nc: 3
+phase: train
+pool_res: [510, 360, 210, 180]
+pool_size: 50
+print_freq: 100
+resblocks: 1
+run_test_freq: 1
+save_epoch_freq: 1
+save_latest_freq: 250
+scale_verts: False
+seed: None
+serial_batches: False
+slide_verts: 0.2
+verbose: False
+verbose_plot: False
+which_epoch: latest
+----------------- End -------------------

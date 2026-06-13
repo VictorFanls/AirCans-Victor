@@ -1,0 +1,39 @@
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\airfoil-simple\thickness 11-20\train\fluent0018.obj has 681 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\airfoil-simple\thickness 11-20\train\fluent2215.obj has 762 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\airfoil-simple\thickness 11-20\train\fluent2220.obj has 798 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\airfoil-simple\thickness 11-20\train\fluent2314.obj has 783 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\airfoil-simple\thickness 11-20\train\fluent2315.obj has 783 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\airfoil-simple\thickness 11-20\train\fluent2414.obj has 1067 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\airfoil-simple\thickness 11-20\train\fluent2418.obj has 699 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\airfoil-simple\thickness 11-20\train\fluent2517.obj has 867 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\airfoil-simple\thickness 11-20\train\fluent2611.obj has 681 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\airfoil-simple\thickness 11-20\train\fluent2613.obj has 645 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\airfoil-simple\thickness 11-20\train\fluent2714.obj has 681 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\airfoil-simple\thickness 11-20\train\fluent2717.obj has 891 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\airfoil-simple\thickness 11-20\train\fluent3412.obj has 741 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\airfoil-simple\thickness 11-20\train\fluent3420.obj has 801 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\airfoil-simple\thickness 11-20\train\fluent3516.obj has 762 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\airfoil-simple\thickness 11-20\train\fluent3611.obj has 663 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\airfoil-simple\thickness 11-20\train\fluent4419.obj has 741 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\airfoil-simple\thickness 11-20\train\fluent4616.obj has 606 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\airfoil-simple\thickness 11-20\train\fluent4717.obj has 642 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\airfoil-simple\thickness 11-20\train\fluent5220.obj has 672 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\airfoil-simple\thickness 11-20\train\fluent5311.obj has 708 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\airfoil-simple\thickness1-10\train\fluent1410.obj has 579 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\airfoil-simple\thickness1-10\train\fluent2110.obj has 1393 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\airfoil-simple\thickness1-10\train\fluent2309.obj has 666 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\airfoil-simple\thickness1-10\train\fluent2710.obj has 636 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\airfoil-simple\thickness1-10\train\fluent3108.obj has 720 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\airfoil-simple\thickness1-10\train\fluent5210.obj has 708 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\airfoil-simple\thickness1-10\train\fluent6210.obj has 687 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\airfoil-simple\thickness1-10\train\fluent6409.obj has 1027 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\airfoil-simple\thickness21-30\train\fluent0024.obj has 723 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\airfoil-simple\thickness21-30\train\fluent2424.obj has 617 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\airfoil-simple\thickness21-30\train\fluent2621.obj has 660 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\airfoil-simple\thickness21-30\train\fluent3121.obj has 720 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\airfoil-simple\thickness21-30\train\fluent3127.obj has 666 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\airfoil-simple\thickness21-30\train\fluent3421.obj has 855 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\airfoil-simple\thickness21-30\train\fluent4222.obj has 777 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\airfoil-simple\thickness21-30\train\fluent4421.obj has 666 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\airfoil-simple\thickness21-30\train\fluent5430.obj has 669 lines
+max_f is 1393

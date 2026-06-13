@@ -1,0 +1,13 @@
+.idea/*
+*.pyc
+*.m~
+
+# data files
+*.obj
+checkpoints
+datasets
+error_dataset
+oriPics
+runs
+log_process
+

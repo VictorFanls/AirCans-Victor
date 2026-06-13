@@ -1,0 +1,17 @@
+================ Training Loss (Sun Dec  1 06:25:23 2024) ================
+(epoch: 13, iters: 16, time: 1.415, data: 2.352) loss: 1.060 
+(epoch: 25, iters: 32, time: 0.164, data: 25.478) loss: 0.997 
+(epoch: 38, iters: 16, time: 1.376, data: 2.083) loss: 0.952 
+(epoch: 50, iters: 32, time: 0.180, data: 24.641) loss: 1.314 
+(epoch: 63, iters: 16, time: 1.299, data: 1.930) loss: 0.741 
+(epoch: 75, iters: 32, time: 0.180, data: 23.619) loss: 0.555 
+(epoch: 88, iters: 16, time: 2.004, data: 1.971) loss: 0.719 
+(epoch: 100, iters: 32, time: 0.181, data: 34.644) loss: 0.611 
+(epoch: 113, iters: 16, time: 1.293, data: 2.004) loss: 0.711 
+(epoch: 125, iters: 32, time: 0.150, data: 23.102) loss: 0.984 
+(epoch: 138, iters: 16, time: 1.323, data: 1.896) loss: 0.425 
+(epoch: 150, iters: 32, time: 0.174, data: 23.587) loss: 0.282 
+(epoch: 163, iters: 16, time: 1.417, data: 1.933) loss: 0.546 
+(epoch: 175, iters: 32, time: 0.135, data: 25.373) loss: 0.529 
+(epoch: 188, iters: 16, time: 1.385, data: 2.391) loss: 0.371 
+(epoch: 200, iters: 32, time: 0.179, data: 24.610) loss: 0.732 

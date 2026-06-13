@@ -1,0 +1,600 @@
+================ Testing Acc (Sun Dec  1 06:25:52 2024) ================
+epoch: 1, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 06:26:32 2024) ================
+epoch: 2, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 06:27:13 2024) ================
+epoch: 3, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 06:27:52 2024) ================
+epoch: 4, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 06:28:32 2024) ================
+epoch: 5, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 06:29:12 2024) ================
+epoch: 6, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 06:29:52 2024) ================
+epoch: 7, TEST ACC: [16.667 %]
+
+================ Testing Acc (Sun Dec  1 06:30:33 2024) ================
+epoch: 8, TEST ACC: [16.667 %]
+
+================ Testing Acc (Sun Dec  1 06:31:13 2024) ================
+epoch: 9, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 06:31:52 2024) ================
+epoch: 10, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 06:32:32 2024) ================
+epoch: 11, TEST ACC: [0.0 %]
+
+================ Testing Acc (Sun Dec  1 06:33:11 2024) ================
+epoch: 12, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 06:33:50 2024) ================
+epoch: 13, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 06:34:28 2024) ================
+epoch: 14, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 06:35:08 2024) ================
+epoch: 15, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 06:35:46 2024) ================
+epoch: 16, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 06:36:26 2024) ================
+epoch: 17, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 06:37:03 2024) ================
+epoch: 18, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 06:37:43 2024) ================
+epoch: 19, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 06:38:22 2024) ================
+epoch: 20, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 06:39:00 2024) ================
+epoch: 21, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 06:39:39 2024) ================
+epoch: 22, TEST ACC: [66.667 %]
+
+================ Testing Acc (Sun Dec  1 06:40:18 2024) ================
+epoch: 23, TEST ACC: [66.667 %]
+
+================ Testing Acc (Sun Dec  1 06:40:57 2024) ================
+epoch: 24, TEST ACC: [66.667 %]
+
+================ Testing Acc (Sun Dec  1 06:41:36 2024) ================
+epoch: 25, TEST ACC: [16.667 %]
+
+================ Testing Acc (Sun Dec  1 06:42:14 2024) ================
+epoch: 26, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 06:42:52 2024) ================
+epoch: 27, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 06:43:31 2024) ================
+epoch: 28, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 06:44:11 2024) ================
+epoch: 29, TEST ACC: [66.667 %]
+
+================ Testing Acc (Sun Dec  1 06:44:49 2024) ================
+epoch: 30, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 06:45:26 2024) ================
+epoch: 31, TEST ACC: [100.0 %]
+
+================ Testing Acc (Sun Dec  1 06:46:04 2024) ================
+epoch: 32, TEST ACC: [66.667 %]
+
+================ Testing Acc (Sun Dec  1 06:46:41 2024) ================
+epoch: 33, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 06:47:19 2024) ================
+epoch: 34, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 06:47:56 2024) ================
+epoch: 35, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 06:48:32 2024) ================
+epoch: 36, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 06:49:09 2024) ================
+epoch: 37, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 06:49:47 2024) ================
+epoch: 38, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 06:50:24 2024) ================
+epoch: 39, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 06:51:00 2024) ================
+epoch: 40, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 06:51:39 2024) ================
+epoch: 41, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 06:52:16 2024) ================
+epoch: 42, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 06:52:55 2024) ================
+epoch: 43, TEST ACC: [66.667 %]
+
+================ Testing Acc (Sun Dec  1 06:53:33 2024) ================
+epoch: 44, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 06:54:11 2024) ================
+epoch: 45, TEST ACC: [66.667 %]
+
+================ Testing Acc (Sun Dec  1 06:54:49 2024) ================
+epoch: 46, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 06:55:29 2024) ================
+epoch: 47, TEST ACC: [66.667 %]
+
+================ Testing Acc (Sun Dec  1 06:56:07 2024) ================
+epoch: 48, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 06:56:46 2024) ================
+epoch: 49, TEST ACC: [66.667 %]
+
+================ Testing Acc (Sun Dec  1 06:57:24 2024) ================
+epoch: 50, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 06:58:03 2024) ================
+epoch: 51, TEST ACC: [16.667 %]
+
+================ Testing Acc (Sun Dec  1 06:58:43 2024) ================
+epoch: 52, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 06:59:22 2024) ================
+epoch: 53, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 07:00:01 2024) ================
+epoch: 54, TEST ACC: [66.667 %]
+
+================ Testing Acc (Sun Dec  1 07:00:41 2024) ================
+epoch: 55, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 07:01:20 2024) ================
+epoch: 56, TEST ACC: [66.667 %]
+
+================ Testing Acc (Sun Dec  1 07:01:59 2024) ================
+epoch: 57, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 07:02:39 2024) ================
+epoch: 58, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 07:03:17 2024) ================
+epoch: 59, TEST ACC: [16.667 %]
+
+================ Testing Acc (Sun Dec  1 07:03:55 2024) ================
+epoch: 60, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 07:04:32 2024) ================
+epoch: 61, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 07:05:10 2024) ================
+epoch: 62, TEST ACC: [66.667 %]
+
+================ Testing Acc (Sun Dec  1 07:05:47 2024) ================
+epoch: 63, TEST ACC: [16.667 %]
+
+================ Testing Acc (Sun Dec  1 07:06:25 2024) ================
+epoch: 64, TEST ACC: [66.667 %]
+
+================ Testing Acc (Sun Dec  1 07:07:03 2024) ================
+epoch: 65, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 07:07:42 2024) ================
+epoch: 66, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 07:08:21 2024) ================
+epoch: 67, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 07:09:00 2024) ================
+epoch: 68, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 07:09:36 2024) ================
+epoch: 69, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 07:10:14 2024) ================
+epoch: 70, TEST ACC: [66.667 %]
+
+================ Testing Acc (Sun Dec  1 07:10:51 2024) ================
+epoch: 71, TEST ACC: [66.667 %]
+
+================ Testing Acc (Sun Dec  1 07:11:28 2024) ================
+epoch: 72, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 07:12:04 2024) ================
+epoch: 73, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 07:12:41 2024) ================
+epoch: 74, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 07:13:18 2024) ================
+epoch: 75, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 07:13:54 2024) ================
+epoch: 76, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 07:14:29 2024) ================
+epoch: 77, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 07:15:08 2024) ================
+epoch: 78, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 07:15:45 2024) ================
+epoch: 79, TEST ACC: [66.667 %]
+
+================ Testing Acc (Sun Dec  1 07:16:22 2024) ================
+epoch: 80, TEST ACC: [16.667 %]
+
+================ Testing Acc (Sun Dec  1 07:16:59 2024) ================
+epoch: 81, TEST ACC: [66.667 %]
+
+================ Testing Acc (Sun Dec  1 07:17:35 2024) ================
+epoch: 82, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 07:18:10 2024) ================
+epoch: 83, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 07:18:45 2024) ================
+epoch: 84, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 07:19:33 2024) ================
+epoch: 85, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 07:20:29 2024) ================
+epoch: 86, TEST ACC: [66.667 %]
+
+================ Testing Acc (Sun Dec  1 07:21:22 2024) ================
+epoch: 87, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 07:22:15 2024) ================
+epoch: 88, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 07:23:08 2024) ================
+epoch: 89, TEST ACC: [66.667 %]
+
+================ Testing Acc (Sun Dec  1 07:24:01 2024) ================
+epoch: 90, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 07:24:59 2024) ================
+epoch: 91, TEST ACC: [16.667 %]
+
+================ Testing Acc (Sun Dec  1 07:25:54 2024) ================
+epoch: 92, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 07:26:52 2024) ================
+epoch: 93, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 07:27:49 2024) ================
+epoch: 94, TEST ACC: [16.667 %]
+
+================ Testing Acc (Sun Dec  1 07:28:48 2024) ================
+epoch: 95, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 07:29:48 2024) ================
+epoch: 96, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 07:30:51 2024) ================
+epoch: 97, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 07:31:49 2024) ================
+epoch: 98, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 07:32:28 2024) ================
+epoch: 99, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 07:33:09 2024) ================
+epoch: 100, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 07:33:48 2024) ================
+epoch: 101, TEST ACC: [66.667 %]
+
+================ Testing Acc (Sun Dec  1 07:34:25 2024) ================
+epoch: 102, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 07:35:01 2024) ================
+epoch: 103, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 07:35:38 2024) ================
+epoch: 104, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 07:36:14 2024) ================
+epoch: 105, TEST ACC: [66.667 %]
+
+================ Testing Acc (Sun Dec  1 07:36:50 2024) ================
+epoch: 106, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 07:37:25 2024) ================
+epoch: 107, TEST ACC: [66.667 %]
+
+================ Testing Acc (Sun Dec  1 07:38:01 2024) ================
+epoch: 108, TEST ACC: [66.667 %]
+
+================ Testing Acc (Sun Dec  1 07:38:36 2024) ================
+epoch: 109, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 07:39:11 2024) ================
+epoch: 110, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 07:39:47 2024) ================
+epoch: 111, TEST ACC: [66.667 %]
+
+================ Testing Acc (Sun Dec  1 07:40:24 2024) ================
+epoch: 112, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 07:40:59 2024) ================
+epoch: 113, TEST ACC: [66.667 %]
+
+================ Testing Acc (Sun Dec  1 07:41:36 2024) ================
+epoch: 114, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 07:42:13 2024) ================
+epoch: 115, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 07:42:50 2024) ================
+epoch: 116, TEST ACC: [66.667 %]
+
+================ Testing Acc (Sun Dec  1 07:43:27 2024) ================
+epoch: 117, TEST ACC: [66.667 %]
+
+================ Testing Acc (Sun Dec  1 07:44:04 2024) ================
+epoch: 118, TEST ACC: [16.667 %]
+
+================ Testing Acc (Sun Dec  1 07:44:39 2024) ================
+epoch: 119, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 07:45:16 2024) ================
+epoch: 120, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 07:45:53 2024) ================
+epoch: 121, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 07:46:29 2024) ================
+epoch: 122, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 07:47:07 2024) ================
+epoch: 123, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 07:47:44 2024) ================
+epoch: 124, TEST ACC: [83.333 %]
+
+================ Testing Acc (Sun Dec  1 07:48:21 2024) ================
+epoch: 125, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 07:48:59 2024) ================
+epoch: 126, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 07:49:36 2024) ================
+epoch: 127, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 07:50:16 2024) ================
+epoch: 128, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 07:50:56 2024) ================
+epoch: 129, TEST ACC: [66.667 %]
+
+================ Testing Acc (Sun Dec  1 07:51:34 2024) ================
+epoch: 130, TEST ACC: [16.667 %]
+
+================ Testing Acc (Sun Dec  1 07:52:13 2024) ================
+epoch: 131, TEST ACC: [66.667 %]
+
+================ Testing Acc (Sun Dec  1 07:52:51 2024) ================
+epoch: 132, TEST ACC: [66.667 %]
+
+================ Testing Acc (Sun Dec  1 07:53:29 2024) ================
+epoch: 133, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 07:54:09 2024) ================
+epoch: 134, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 07:54:48 2024) ================
+epoch: 135, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 07:55:29 2024) ================
+epoch: 136, TEST ACC: [16.667 %]
+
+================ Testing Acc (Sun Dec  1 07:56:07 2024) ================
+epoch: 137, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 07:56:44 2024) ================
+epoch: 138, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 07:57:23 2024) ================
+epoch: 139, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 07:58:00 2024) ================
+epoch: 140, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 07:58:38 2024) ================
+epoch: 141, TEST ACC: [66.667 %]
+
+================ Testing Acc (Sun Dec  1 07:59:16 2024) ================
+epoch: 142, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 07:59:54 2024) ================
+epoch: 143, TEST ACC: [66.667 %]
+
+================ Testing Acc (Sun Dec  1 08:00:34 2024) ================
+epoch: 144, TEST ACC: [16.667 %]
+
+================ Testing Acc (Sun Dec  1 08:01:12 2024) ================
+epoch: 145, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 08:01:48 2024) ================
+epoch: 146, TEST ACC: [66.667 %]
+
+================ Testing Acc (Sun Dec  1 08:02:27 2024) ================
+epoch: 147, TEST ACC: [66.667 %]
+
+================ Testing Acc (Sun Dec  1 08:03:05 2024) ================
+epoch: 148, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 08:03:40 2024) ================
+epoch: 149, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 08:04:17 2024) ================
+epoch: 150, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 08:04:54 2024) ================
+epoch: 151, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 08:05:30 2024) ================
+epoch: 152, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 08:06:06 2024) ================
+epoch: 153, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 08:06:42 2024) ================
+epoch: 154, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 08:07:18 2024) ================
+epoch: 155, TEST ACC: [66.667 %]
+
+================ Testing Acc (Sun Dec  1 08:07:54 2024) ================
+epoch: 156, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 08:08:29 2024) ================
+epoch: 157, TEST ACC: [66.667 %]
+
+================ Testing Acc (Sun Dec  1 08:09:06 2024) ================
+epoch: 158, TEST ACC: [66.667 %]
+
+================ Testing Acc (Sun Dec  1 08:09:42 2024) ================
+epoch: 159, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 08:10:17 2024) ================
+epoch: 160, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 08:10:56 2024) ================
+epoch: 161, TEST ACC: [83.333 %]
+
+================ Testing Acc (Sun Dec  1 08:11:34 2024) ================
+epoch: 162, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 08:12:13 2024) ================
+epoch: 163, TEST ACC: [66.667 %]
+
+================ Testing Acc (Sun Dec  1 08:12:52 2024) ================
+epoch: 164, TEST ACC: [66.667 %]
+
+================ Testing Acc (Sun Dec  1 08:13:31 2024) ================
+epoch: 165, TEST ACC: [66.667 %]
+
+================ Testing Acc (Sun Dec  1 08:14:09 2024) ================
+epoch: 166, TEST ACC: [66.667 %]
+
+================ Testing Acc (Sun Dec  1 08:14:48 2024) ================
+epoch: 167, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 08:15:27 2024) ================
+epoch: 168, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 08:16:05 2024) ================
+epoch: 169, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 08:16:45 2024) ================
+epoch: 170, TEST ACC: [66.667 %]
+
+================ Testing Acc (Sun Dec  1 08:17:23 2024) ================
+epoch: 171, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 08:18:00 2024) ================
+epoch: 172, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 08:18:38 2024) ================
+epoch: 173, TEST ACC: [66.667 %]
+
+================ Testing Acc (Sun Dec  1 08:19:16 2024) ================
+epoch: 174, TEST ACC: [66.667 %]
+
+================ Testing Acc (Sun Dec  1 08:19:56 2024) ================
+epoch: 175, TEST ACC: [66.667 %]
+
+================ Testing Acc (Sun Dec  1 08:20:33 2024) ================
+epoch: 176, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 08:21:12 2024) ================
+epoch: 177, TEST ACC: [83.333 %]
+
+================ Testing Acc (Sun Dec  1 08:21:49 2024) ================
+epoch: 178, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 08:22:26 2024) ================
+epoch: 179, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 08:23:05 2024) ================
+epoch: 180, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 08:23:44 2024) ================
+epoch: 181, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 08:24:23 2024) ================
+epoch: 182, TEST ACC: [0.0 %]
+
+================ Testing Acc (Sun Dec  1 08:25:01 2024) ================
+epoch: 183, TEST ACC: [66.667 %]
+
+================ Testing Acc (Sun Dec  1 08:25:38 2024) ================
+epoch: 184, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 08:26:15 2024) ================
+epoch: 185, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 08:26:52 2024) ================
+epoch: 186, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 08:27:32 2024) ================
+epoch: 187, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 08:28:11 2024) ================
+epoch: 188, TEST ACC: [16.667 %]
+
+================ Testing Acc (Sun Dec  1 08:28:48 2024) ================
+epoch: 189, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 08:29:25 2024) ================
+epoch: 190, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 08:30:03 2024) ================
+epoch: 191, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 08:30:42 2024) ================
+epoch: 192, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 08:31:19 2024) ================
+epoch: 193, TEST ACC: [66.667 %]
+
+================ Testing Acc (Sun Dec  1 08:31:59 2024) ================
+epoch: 194, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 08:32:38 2024) ================
+epoch: 195, TEST ACC: [66.667 %]
+
+================ Testing Acc (Sun Dec  1 08:33:17 2024) ================
+epoch: 196, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 08:33:56 2024) ================
+epoch: 197, TEST ACC: [33.333 %]
+
+================ Testing Acc (Sun Dec  1 08:34:35 2024) ================
+epoch: 198, TEST ACC: [66.667 %]
+
+================ Testing Acc (Sun Dec  1 08:35:12 2024) ================
+epoch: 199, TEST ACC: [50.0 %]
+
+================ Testing Acc (Sun Dec  1 08:35:50 2024) ================
+epoch: 200, TEST ACC: [50.0 %]
+

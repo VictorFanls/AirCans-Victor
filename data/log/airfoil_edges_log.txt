@@ -1,0 +1,83 @@
+path is C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness1-10\0006.msh, len of edges is 4585
+path is C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness1-10\1410.msh, len of edges is 2208
+path is C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness1-10\2110.msh, len of edges is 2152
+path is C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness1-10\2309.msh, len of edges is 1944
+path is C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness1-10\2710.msh, len of edges is 1872
+path is C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness1-10\3108.msh, len of edges is 2452
+path is C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness1-10\5210.msh, len of edges is 1665
+path is C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness1-10\6210.msh, len of edges is 1880
+path is C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness1-10\6409.msh, len of edges is 2569
+path is C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness11-20\0012.msh, len of edges is 3099
+path is C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness11-20\0018.msh, len of edges is 2327
+path is C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness11-20\2215.msh, len of edges is 1999
+path is C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness11-20\2220.msh, len of edges is 1964
+path is C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness11-20\2314.msh, len of edges is 1999
+path is C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness11-20\2315.msh, len of edges is 1827
+path is C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness11-20\2414.msh, len of edges is 2452
+path is C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness11-20\2418.msh, len of edges is 2053
+path is C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness11-20\2517.msh, len of edges is 1849
+path is C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness11-20\2611.msh, len of edges is 1872
+path is C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness11-20\2613.msh, len of edges is 1786
+path is C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness11-20\2714.msh, len of edges is 1822
+path is C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness11-20\2717.msh, len of edges is 1691
+path is C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness11-20\3412.msh, len of edges is 1986
+path is C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness11-20\3420.msh, len of edges is 1883
+path is C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness11-20\3516.msh, len of edges is 1679
+path is C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness11-20\3611.msh, len of edges is 1871
+path is C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness11-20\4415.msh, len of edges is 3629
+path is C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness11-20\4419.msh, len of edges is 1904
+path is C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness11-20\4616.msh, len of edges is 1818
+path is C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness11-20\4717.msh, len of edges is 1824
+path is C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness11-20\5220.msh, len of edges is 1683
+path is C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness11-20\5311.msh, len of edges is 1652
+path is C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness21-30\0024.msh, len of edges is 2008
+path is C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness21-30\2424.msh, len of edges is 1373
+path is C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness21-30\2621.msh, len of edges is 1952
+path is C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness21-30\3121.msh, len of edges is 1683
+path is C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness21-30\3127.msh, len of edges is 1817
+path is C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness21-30\3421.msh, len of edges is 1891
+path is C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness21-30\4222.msh, len of edges is 1824
+path is C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness21-30\4421.msh, len of edges is 1747
+path is C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness21-30\5430.msh, len of edges is 1654
+
+
+
+
+file C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness1-10\train\1410.obj has 2762 lines
+file C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness1-10\train\2110.obj has 2702 lines
+file C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness1-10\train\2309.obj has 2474 lines
+file C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness1-10\train\2710.obj has 2342 lines
+file C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness1-10\train\3108.obj has 3080 lines
+file C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness1-10\train\5210.obj has 2099 lines
+file C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness1-10\train\6210.obj has 2348 lines
+file C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness1-10\train\6409.obj has 3207 lines
+file C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness11-20\train\0018.obj has 2939 lines
+file C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness11-20\train\2215.obj has 2489 lines
+file C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness11-20\train\2220.obj has 2447 lines
+file C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness11-20\train\2314.obj has 2486 lines
+file C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness11-20\train\2315.obj has 2300 lines
+file C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness11-20\train\2414.obj has 3082 lines
+file C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness11-20\train\2418.obj has 2570 lines
+file C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness11-20\train\2517.obj has 2318 lines
+file C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness11-20\train\2611.obj has 2360 lines
+file C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness11-20\train\2613.obj has 2243 lines
+file C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness11-20\train\2714.obj has 2294 lines
+file C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness11-20\train\2717.obj has 2108 lines
+file C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness11-20\train\3412.obj has 2486 lines
+file C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness11-20\train\3420.obj has 2357 lines
+file C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness11-20\train\3516.obj has 2180 lines
+file C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness11-20\train\3611.obj has 2354 lines
+file C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness11-20\train\4419.obj has 2372 lines
+file C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness11-20\train\4616.obj has 2357 lines
+file C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness11-20\train\4717.obj has 2285 lines
+file C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness11-20\train\5220.obj has 2108 lines
+file C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness11-20\train\5311.obj has 2075 lines
+file C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness21-30\train\0024.obj has 2540 lines
+file C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness21-30\train\2424.obj has 1717 lines
+file C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness21-30\train\2621.obj has 2432 lines
+file C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness21-30\train\3121.obj has 2126 lines
+file C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness21-30\train\3127.obj has 2264 lines
+file C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness21-30\train\3421.obj has 2363 lines
+file C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness21-30\train\4222.obj has 2282 lines
+file C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness21-30\train\4421.obj has 2198 lines
+file C:\Users\s356058\Documents\projects\MeshCNN\datasets\airfoil\thickness21-30\train\5430.obj has 2060 lines

@@ -1,0 +1,28 @@
+C:\Users\s356058\AppData\Local\Programs\Python\Python312\python.exe C:\Users\s356058\Documents\projects\meshcnn-lushun\data\show_obj.py
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\coarse-simple\coarse thickness 1-10\train\fluent21005.obj has 550 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\coarse-simple\coarse thickness 1-10\train\fluent21009.obj has 599 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\coarse-simple\coarse thickness 1-10\train\fluent21010.obj has 8616 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\coarse-simple\coarse thickness 1-10\train\fluent22006.obj has 562 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\coarse-simple\coarse thickness 1-10\train\fluent22007.obj has 8949 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\coarse-simple\coarse thickness 1-10\train\fluent23008.obj has 580 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\coarse-simple\coarse thickness 1-10\train\fluent24008.obj has 556 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\coarse-simple\coarse thickness 1-10\train\fluent25004.obj has 568 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\coarse-simple\coarse thickness 1-10\train\fluent25009.obj has 532 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\coarse-simple\coarse thickness 11-20\train\fluent04018.obj has 565 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\coarse-simple\coarse thickness 11-20\train\fluent14017.obj has 571 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\coarse-simple\coarse thickness 11-20\train\fluent21014.obj has 604 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\coarse-simple\coarse thickness 11-20\train\fluent21016.obj has 586 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\coarse-simple\coarse thickness 11-20\train\fluent23012.obj has 608 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\coarse-simple\coarse thickness 11-20\train\fluent24019.obj has 535 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\coarse-simple\coarse thickness 11-20\train\fluent25011.obj has 496 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\coarse-simple\coarse thickness 11-20\train\fluent34014.obj has 487 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\coarse-simple\coarse thickness 21-30\train\fluent21021.obj has 550 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\coarse-simple\coarse thickness 21-30\train\fluent21028.obj has 529 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\coarse-simple\coarse thickness 21-30\train\fluent22021.obj has 547 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\coarse-simple\coarse thickness 21-30\train\fluent23023.obj has 538 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\coarse-simple\coarse thickness 21-30\train\fluent23024.obj has 541 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\coarse-simple\coarse thickness 21-30\train\fluent24022.obj has 553 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\coarse-simple\coarse thickness 21-30\train\fluent24024.obj has 538 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\coarse-simple\coarse thickness 21-30\train\fluent25021.obj has 529 lines
+file C:\Users\s356058\Documents\projects\meshcnn-lushun\datasets\coarse-simple\coarse thickness 21-30\train\fluent25026.obj has 538 lines
+max_f is 8949
